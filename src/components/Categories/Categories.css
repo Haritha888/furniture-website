@@ -1,0 +1,170 @@
+.categories{
+  padding:80px 60px;
+  background:#f9f9f9;
+}
+
+/* HEADING */
+
+.cat-heading{
+  text-align:center;
+  margin-bottom:50px;
+}
+
+.cat-heading p{
+  color:#777;
+  font-size:18px;
+  margin-bottom:10px;
+}
+
+.cat-heading h2{
+  font-size:42px;
+  color:#111;
+}
+
+.cat-heading h2 span{
+  color:#666;
+}
+
+/* CONTAINER */
+
+.cat-container{
+  display:grid;
+  grid-template-columns:1.3fr 1fr;
+  gap:25px;
+}
+
+/* RIGHT */
+
+.cat-right{
+  display:flex;
+  flex-direction:column;
+  gap:25px;
+}
+
+/* CARD */
+
+.cat-card{
+  position:relative;
+  background:#fff;
+  border-radius:25px;
+  overflow:hidden;
+  padding:30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  min-height:280px;
+  cursor:pointer;
+  transition:0.4s;
+  box-shadow:0 5px 20px rgba(0,0,0,0.06);
+}
+
+.cat-card:hover{
+  transform:translateY(-8px);
+}
+
+/* LARGE CARD */
+
+.large{
+  min-height:590px;
+}
+
+/* TEXT */
+
+.cat-text{
+  z-index:2;
+}
+
+.tag{
+  display:inline-block;
+  padding:8px 18px;
+  background:#111;
+  color:#fff;
+  border-radius:30px;
+  font-size:14px;
+  margin-bottom:20px;
+}
+
+.cat-text h3{
+  font-size:38px;
+  margin-bottom:20px;
+  color:#111;
+}
+
+.cat-text ul{
+  list-style:none;
+  padding:0;
+  margin-bottom:25px;
+}
+
+.cat-text ul li{
+  margin-bottom:12px;
+  color:#555;
+  font-size:17px;
+}
+
+.cat-text button{
+  padding:14px 28px;
+  border:none;
+  background:#111;
+  color:#fff;
+  border-radius:10px;
+  cursor:pointer;
+  font-size:15px;
+  transition:0.3s;
+}
+
+.cat-text button:hover{
+  background:#333;
+}
+
+/* IMAGE */
+
+.cat-card img{
+  width:230px;
+  object-fit:contain;
+  transition:0.4s;
+}
+
+.cat-card:hover img{
+  transform:scale(1.08);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+  .cat-container{
+    grid-template-columns:1fr;
+  }
+
+  .large{
+    min-height:auto;
+  }
+
+}
+
+@media(max-width:768px){
+
+  .categories{
+    padding:60px 20px;
+  }
+
+  .cat-card{
+    flex-direction:column;
+    text-align:center;
+    gap:20px;
+  }
+
+  .cat-text h3{
+    font-size:30px;
+  }
+
+  .cat-card img{
+    width:180px;
+  }
+
+  .cat-heading h2{
+    font-size:32px;
+  }
+
+}

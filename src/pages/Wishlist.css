@@ -1,0 +1,29 @@
+.wishlist-page{
+  padding:40px;
+  min-height:80vh;
+}
+
+.wishlist-item{
+  display:flex;
+  gap:20px;
+  align-items:center;
+  margin-bottom:20px;
+  border:1px solid #ddd;
+  padding:20px;
+  border-radius:10px;
+}
+
+.wishlist-item img{
+  width:150px;
+  border-radius:10px;
+}
+
+.wishlist-item button{
+  margin-top:10px;
+  padding:10px 20px;
+  border:none;
+  background:red;
+  color:#fff;
+  cursor:pointer;
+  border-radius:5px;
+}

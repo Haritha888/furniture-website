@@ -1,0 +1,35 @@
+.faq {
+  padding: 60px 80px;
+  background: #fff;
+}
+
+.faq h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* CONTAINER */
+.faq-container {
+  max-width: 700px;
+  margin: auto;
+}
+
+/* ITEM */
+.faq-item {
+  border-bottom: 1px solid #ddd;
+  padding: 15px 0;
+}
+
+/* QUESTION */
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+/* ANSWER */
+.faq-answer {
+  margin-top: 10px;
+  color: #555;
+}
